@@ -259,7 +259,7 @@ Technologies I work with, experiment with and use to build products.
 ### INFRASTRUCTURE & TOOLS
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,linux,cloudflare" />
+<img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,cloudflare" />
 </p>
 
 ### ADDITIONAL TECHNOLOGIES
