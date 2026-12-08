@@ -1,354 +1,168 @@
-
-<!-- ==========================================
-     SRUSTI PATEL | GITHUB PROFILE
-     Theme: Midnight Engineering
-=========================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:142B43,100:075985&height=190&section=header&text=SRUSTI%20PATEL.&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=14&descAlignY=68&animation=fadeIn" />
+# SRUSTI PATEL
 
-<br/>
+### FULL-STACK DEVELOPER · PRODUCT BUILDER · ENGINEERING STUDENT
 
-<a href="https://linkedin.com/in/srusti-patel-b8302b333">
-<img src="https://img.shields.io/badge/LINKEDIN-0B66C3?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:patelsrusti455@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/PORTFOLIO-142B43?style=flat-square&logo=vercel&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/srusti118">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
+I build web applications that solve practical problems —  
+from offline-first systems to real-time communication platforms.
 
-<br/><br/>
-
-**FULL STACK DEVELOPER** &nbsp;·&nbsp; **PRODUCT BUILDER** &nbsp;·&nbsp; **ENGINEERING STUDENT**
-
-*I like understanding how things work, building them from the ground up,*
-*and solving the engineering problems that come along the way.*
+[LinkedIn](https://linkedin.com/in/srusti-patel-b8302b333) ·
+[Email](mailto:patelsrusti455@gmail.com) ·
+[GitHub](https://github.com/srusti118)
 
 </div>
-
-<br/>
 
 ---
 
-## `01` &nbsp; THE DEVELOPER
+## 01 / A LITTLE ABOUT ME
 
-I'm Srusti, a Computer Engineering student and Full Stack Developer
-who enjoys working across the entire application stack.
+I'm a Computer Engineering student at LJ Institute of Engineering & Technology, Ahmedabad, interested in building reliable, scalable and thoughtful software.
 
-My interests go beyond making interfaces work. I enjoy building
-the underlying systems too — from authentication and database
-architecture to real-time communication, encryption and offline synchronization.
+My work spans frontend engineering, backend systems, real-time applications and product development. I enjoy understanding how things work beneath the interface — from data synchronization and authentication to API architecture and deployment.
 
-Currently pursuing B.E. in Computer Engineering at
-**LJ Institute of Engineering & Technology, Ahmedabad.**
+- Currently pursuing B.E. in Computer Engineering (2024–2028).
+- Software Developer Intern at **Tezi App** (Feb–Aug 2026).
+- Co-Founder of **BinaryBrains**, a student-led technology community.
+- Interested in full-stack engineering, product architecture and emerging technologies.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**A few numbers**
 
-**CURRENTLY BUILDING**
+| 9.75 | 10.00 | 1,200+ |
+|:---:|:---:|:---:|
+| Semester 3 SPI | Semester 4 SPI | Community members |
 
-Exploring scalable full-stack applications, application security
-and reliable software systems.
+---
 
-</td>
-<td width="50%" valign="top">
+## 02 / SELECTED ENGINEERING WORK
 
-**OUTSIDE THE CODE**
+### 01 — LeadX
+**B2B Lead Generation & Enrichment Platform**
 
-Co-Founder of BinaryBrains, a student developer community
-with 1,200+ members at LJIET.
+A lead discovery and enrichment platform designed to make prospect research and outreach preparation more structured.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `TanStack Query`
 
-**INDUSTRY EXPERIENCE**
+- Built a lead discovery workspace with multi-facet filtering by industry, location, company size and job role.
+- Developed automated search-dorking pipelines to discover public business profiles and enrich company records.
+- Implemented email verification using syntax checks, MX records and domain validation.
+- Added deduplication, confidence scoring and background export workflows.
+- Used Zod and React Hook Form for validated campaign list creation.
 
-Software Developer Intern at Tezi App.
+[Repository](YOUR_LEADX_REPOSITORY_URL)
 
-Worked on production features for HelioCoach.
+---
 
-</td>
-<td width="50%" valign="top">
+### 02 — Dear Diary
+**Offline-First Journaling Progressive Web App**
 
-**ENGINEERING MINDSET**
+A journaling application designed to remain usable without an internet connection, with reliable synchronization when connectivity returns.
 
-Understand the problem. Design the system.
-Build it. Test it. Make it better.
+`React 19` `Node.js` `Express` `MongoDB` `IndexedDB` `Service Workers`
 
-</td>
-</tr>
-</table>
+- Built a custom IndexedDB synchronization queue to manage offline edits.
+- Implemented temporary-to-server ID mapping when queued records synchronize.
+- Designed service-worker caching strategies for navigation and static assets.
+- Added recovery handling for offline lazy-loaded chunk failures.
+- Integrated Better Auth, Google OAuth, refresh cookies and CSRF validation.
+- Implemented scheduled reminders using Node Cron and VAPID Web Push.
+- Containerized the application using Docker Compose.
 
-<br/>
+[Repository](YOUR_DEAR_DIARY_REPOSITORY_URL)
 
-## `02` &nbsp; SELECTED ENGINEERING WORK
+---
 
-Not just projects built to demonstrate a framework.
-These are applications involving real engineering challenges.
+### 03 — Yappy
+**Encrypted Real-Time Messaging & Calling Application**
 
-<br/>
+A communication platform combining private messaging, peer-to-peer calls and real-time interactions.
 
-<table>
-<tr>
-<td width="100%" valign="top">
+`React` `Node.js` `Socket.IO` `WebRTC` `MongoDB` `Web Crypto API`
 
-### 01 / LeadX
+- Implemented client-side message encryption using ECDH (P-256) and AES-GCM (256-bit).
+- Stored cryptographic keys as JWK in IndexedDB; plaintext messages remain on user devices.
+- Built peer-to-peer voice/video calling and screen sharing using WebRTC.
+- Used Socket.IO for signaling, typing indicators, reactions and unread counts.
+- Integrated Better Auth with email, Google and GitHub authentication.
+- Added secure uploads, request sanitization and rate limiting.
 
-**B2B LEAD GENERATION & ENRICHMENT PLATFORM**
+[Repository](YOUR_YAPPY_REPOSITORY_URL)
 
-<img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+---
 
-A lead discovery and enrichment workspace designed to help teams
-find, qualify, organize and export business prospects.
+## 03 / PROFESSIONAL EXPERIENCE
 
-**ENGINEERING HIGHLIGHTS**
+### Software Developer Intern — Tezi App
+**February 2026 – August 2026**
 
-- Automated search-dorking and domain parsing pipelines.
-- Multi-facet prospect filtering with cached pagination.
-- Company metadata enrichment and contact extraction.
-- Email verification through syntax, MX records and domain validation.
-- Deduplication with confidence scoring.
-- Campaign builders and rate-limited background exports.
+Worked on production application development, engineering workflows and full-stack feature delivery.
 
-**THE INTERESTING PART:** Turning scattered public business information
-into structured, verified and usable lead data.
+- Completed a structured engineering onboarding roadmap covering ORM modeling, Zod validation, Better Auth, telemetry, Sentry, React Hook Form and PWA fundamentals.
+- Built and shipped production features for **HelioCoach**, a supplement-tracking PWA launched on Product Hunt.
+- Owned UI workflows, API integrations, PWA capabilities and client-side state management.
+- Contributed to backend migrations, Swagger API documentation and Docker-based development environments.
+- Supported the transition from PWA to Flutter through selected Flutter/Dart modules.
+- Worked with multi-branch release workflows, pull requests, merge conflicts and end-to-end feature ownership.
 
-<br/>
+---
 
-<a href="YOUR_LEADX_REPOSITORY_URL">↗ EXPLORE REPOSITORY</a>
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-### 02 / Dear Diary
-
-**OFFLINE-FIRST JOURNALING PWA**
-
-<img src="https://img.shields.io/badge/REACT_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/INDEXEDDB-764ABC?style=flat-square"/>
-<img src="https://img.shields.io/badge/MONGODB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-
-A journaling application designed to remain usable even when
-the internet connection disappears.
-
-**ENGINEERING HIGHLIGHTS**
-
-- Custom IndexedDB-based offline synchronization queue.
-- Compaction of redundant offline edits before replay.
-- Temporary client ID to MongoDB ObjectID reconciliation.
-- Service Worker caching with Network First and Cache First strategies.
-- Recovery from offline lazy-chunk loading failures.
-- Better Auth, Google OAuth and CSRF protection.
-- Scheduled reminders using Node-Cron and VAPID Web Push.
-
-**THE INTERESTING PART:** Making offline edits synchronize reliably
-without losing or duplicating user data.
-
-<br/>
-
-<a href="YOUR_DEAR_DIARY_REPOSITORY_URL">↗ EXPLORE REPOSITORY</a>
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-### 03 / Yappy
-
-**END-TO-END ENCRYPTED MESSAGING & CALLING**
-
-<img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/WEBRTC-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/SOCKET.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-
-A real-time communication application combining encrypted
-messaging with peer-to-peer audio and video communication.
-
-**ENGINEERING HIGHLIGHTS**
-
-- ECDH P-256 key exchange and AES-GCM-256 encryption.
-- Client-side encryption using the Web Crypto API.
-- JWK encryption key persistence in IndexedDB.
-- Peer-to-peer voice, video and screen sharing using WebRTC.
-- Socket.IO signaling and synchronized call controls.
-- Real-time typing indicators, reactions and unread counts.
-- Offline message queue and reconnection recovery.
-- Better Auth with Google, GitHub and email authentication.
-
-**THE INTERESTING PART:** Building real-time communication while
-ensuring plaintext messages never leave the user's device.
-
-<br/>
-
-<a href="YOUR_YAPPY_REPOSITORY_URL">↗ EXPLORE REPOSITORY</a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## `03` &nbsp; TECHNOLOGIES & TOOLS
-
-I work across frontend, backend and infrastructure rather than
-limiting myself to one part of the stack.
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=ts,js,java,dart,python,rust&theme=dark"/>
-
-<br/><br/>
-
-**FRONTEND & INTERFACE ENGINEERING**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,threejs&theme=dark"/>
-
-<br/><br/>
-
-**BACKEND & DATA**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mongodb,redis&theme=dark"/>
-
-<br/><br/>
-
-**INFRASTRUCTURE & DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,vercel&theme=dark"/>
-
-</div>
-
-<br/>
-
-<details>
-<summary><b>▸ More about my technical toolkit</b></summary>
-
-<br/>
+## 04 / TECHNICAL TOOLKIT
 
 | Area | Technologies |
-|:---|:---|
-| API Development | REST APIs, oRPC, Express.js, Spring Boot |
-| Real-time Systems | Socket.IO, WebRTC, Server-Sent Events |
-| Databases & ORM | PostgreSQL, MongoDB, Redis, Orchid ORM, Mongoose |
-| Authentication | Better Auth, OAuth, session management |
-| Validation | Zod, React Hook Form |
-| State Management | Zustand, TanStack Query |
-| Storage | IndexedDB, Cloudinary |
-| DevOps | Docker, Docker Compose, AWS, Vercel |
-| Monitoring | Sentry, Swagger |
+|---|---|
+| Languages | TypeScript, JavaScript, Java, Dart, Python, Rust (Basics) |
+| Frontend | React, Next.js, Flutter, Tailwind CSS, Three.js |
+| Backend | Node.js, Express.js, Spring Boot, REST APIs, oRPC |
+| Real-time | Socket.IO, WebRTC, Server-Sent Events |
+| Databases | PostgreSQL, MongoDB, Redis, IndexedDB |
+| ORM & Data | Orchid ORM, Mongoose |
+| State & Validation | Zustand, TanStack Query, Zod, React Hook Form |
+| Authentication | Better Auth |
+| Infrastructure | Docker, AWS, Vercel, Linux |
+| Tools | Git, GitHub, Swagger, Sentry, Cloudinary |
+| Web3 | viem, Ethers.js |
 
-</details>
+---
 
-<br/>
+## 05 / COMMUNITY & LEADERSHIP
 
-## `04` &nbsp; EXPERIENCE
+### Co-Founder — BinaryBrains
+**LJIET Tech Community · 2024 – Present**
 
-### SOFTWARE DEVELOPER INTERN — TEZI APP
+- Help lead a technology community of 1,200+ students.
+- Organize technology updates, meetups and hands-on AI workshops.
+- Coordinate collaborations and partnerships with external technology events.
 
-`FEB 2026 — AUG 2026`
+### Volunteer — Tech Communities, Ahmedabad
+**2025 – Present**
 
-Worked on HelioCoach, a supplement habit-coaching application
-launched on Product Hunt.
+- Support speaker coordination and event logistics.
+- Help manage attendee engagement and student participation.
+- Contribute to technology-focused community events.
 
-- Owned individual production features across UI, API integration and client state management.
-- Contributed to the transition from PWA to Flutter, learning and implementing Flutter/Dart modules.
-- Worked with Better Auth, Orchid ORM, PostgreSQL and Docker.
-- Managed database migrations and interactive Swagger API documentation.
-- Followed review-driven Git workflows, pull requests and release branches.
+---
 
-<br/>
+## 06 / EDUCATION
 
-## `05` &nbsp; BEYOND DEVELOPMENT
+**LJ Institute of Engineering & Technology, Ahmedabad**  
+B.E. — Computer Engineering  
+2024 – 2028 (Expected)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### BinaryBrains
-
-**CO-FOUNDER · 2024 — PRESENT**
-
-LJIET Student Technology Community
-
-- Leading a community of 1,200+ members.
-- Organizing technical meetups.
-- Conducting hands-on AI workshops.
-- Building partnerships with external tech events.
-
-</td>
-<td width="50%" valign="top">
-
-### Tech Communities
-
-**VOLUNTEER · 2025 — PRESENT**
-
-Ahmedabad Developer Community
-
-- Speaker coordination.
-- Attendee logistics.
-- Developer event support.
-- Student engagement.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## `06` &nbsp; GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srusti118&bg_color=0d1117&color=58a6ff&line=38bdf8&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE"/>
-
-<br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=srusti118&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srusti118&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=srusti118&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
-
-</div>
-
-<br/>
+**Academic Highlights**
+- Semester 3 SPI: 9.75
+- Semester 4 SPI: 10.00
+- JEE Main: 94.35 percentile
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:142B43,100:101827&height=115&section=footer"/>
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-### BUILD WITH CURIOSITY. ENGINEER WITH INTENTION.
+[LinkedIn](https://linkedin.com/in/srusti-patel-b8302b333) ·
+[Email](mailto:patelsrusti455@gmail.com) ·
+[GitHub](https://github.com/srusti118)
 
-**Open to interesting engineering conversations and collaborations.**
-
-<a href="mailto:patelsrusti455@gmail.com">LET'S CONNECT ↗</a>
-
-<br/><br/>
-
-<sub>Designed & built with intention by Srusti Patel · © 2026</sub>
+*Curiosity drives the questions. Engineering builds the answers.*
 
 </div>
